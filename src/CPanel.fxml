@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="498.0" prefWidth="719.0" style="-fx-background-color: pink;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25">
+   <children>
+      <Label layoutX="103.0" layoutY="192.0" prefHeight="204.0" prefWidth="538.0" text="Welcom , Cpanel" textFill="#1e0b0b">
+         <font>
+            <Font name="Times New Roman Bold" size="63.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
